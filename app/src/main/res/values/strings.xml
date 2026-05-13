@@ -1,0 +1,115 @@
+<resources>
+    <string name="app_name">Namma Pustaka</string>
+    <string name="nav_books">Books</string>
+    <string name="nav_scan">Scan</string>
+    <string name="nav_history">History</string>
+    <string name="nav_students">Students</string>
+    <string name="nav_ranking">Ranking</string>
+
+    <string name="auth_welcome_back">Welcome Back</string>
+    <string name="auth_create_account">Create Account</string>
+    <string name="auth_login_subtitle">Login to Namma Pustaka</string>
+    <string name="auth_register_subtitle">Join our community</string>
+    <string name="email">Email</string>
+    <string name="password">Password</string>
+    <string name="auth_invalid_credentials">Invalid email or password</string>
+    <string name="auth_registration_success">Registration successful! Please login.</string>
+    <string name="auth_registration_failed">Registration failed. Try again.</string>
+    <string name="login">Login</string>
+    <string name="register">Register</string>
+    <string name="auth_no_account">Don\'t have an account? Register</string>
+    <string name="auth_have_account">Already have an account? Login</string>
+    <string name="auth_google_login">Login with Google</string>
+    <string name="auth_google_register">Register with Google</string>
+
+    <string name="welcome_title">Welcome to Namma Pustaka</string>
+    <string name="welcome_subtitle">Explore, Borrow, and Grow with our digital library.</string>
+    <string name="get_started">Get Started</string>
+
+    <string name="home_title">Smart Library</string>
+    <string name="logout">Logout</string>
+    <string name="add_book">Add Book</string>
+    <string name="search_hint">Search title or author...</string>
+    <string name="cat_all">All</string>
+    <string name="cat_story">Story</string>
+    <string name="cat_science">Science</string>
+    <string name="cat_history">History</string>
+    <string name="cat_literature">Literature</string>
+    <string name="cat_kannada">Kannada</string>
+    <string name="empty_library">Your library is empty. Add your first book!</string>
+    <string name="status_issued">Issued</string>
+    <string name="status_available">Available</string>
+    <string name="pages_suffix">pgs</string>
+
+    <string name="scan_permission_required">Camera permission is required to scan QR codes</string>
+    <string name="grant_permission">Grant Permission</string>
+    <string name="scan_qr_title">Scan Book QR Code</string>
+    <string name="scan_instruction">Place the code inside the colorful frame</string>
+    <string name="book_detected">Book Detected!</string>
+    <string name="status_currently_issued">Status: Currently Issued</string>
+    <string name="status_available_full">Status: Available</string>
+    <string name="scanned_content">SCANNED CONTENT</string>
+    <string name="no_students_registered">No students registered.\nPlease add a student first.</string>
+    <string name="add_student">Add Student</string>
+    <string name="select_student_borrow">Select Student to Borrow</string>
+    <string name="confirm_return">Confirm Return</string>
+    <string name="confirm_borrow">Confirm Borrow</string>
+    <string name="book_not_found">This book is not in the library database.</string>
+    <string name="add_this_book">Add This Book</string>
+    <string name="scan_another">Scan Another Book</string>
+
+    <string name="history_title">Lending History</string>
+    <string name="transaction_records">Transaction Records</string>
+    <string name="track_transactions">Track all book borrows and returns</string>
+    <string name="no_transactions">No transactions recorded yet.</string>
+    <string name="student_label">Student: %s</string>
+    <string name="borrowed_label">Borrowed: %s</string>
+    <string name="returned_label">Returned: %s</string>
+    <string name="overdue_label">OVERDUE (Limit: 7 Days)</string>
+
+    <string name="students_title">Students</string>
+    <string name="register_new_student">Register New Student</string>
+    <string name="full_name_label">Full Name</string>
+    <string name="student_id_label">Student ID</string>
+    <string name="class_grade_label">Class/Grade</string>
+    <string name="registered_students">Registered Students</string>
+    <string name="no_students">No students registered yet.</string>
+    <string name="student_info_format">ID: %1$s • Class: %2$s</string>
+
+    <string name="leaderboard_title">Reading Leaderboard</string>
+    <string name="top_students">Top Students</string>
+    <string name="ranking_subtitle">Ranking based on total pages read this month</string>
+    <string name="no_reading_data">No reading data yet</string>
+    <string name="pages_read_format">%d Pages Read</string>
+
+    <string name="book_not_found_detail">Book not found</string>
+    <string name="book_details_title">Book Details</string>
+    <string name="author_by">by %s</string>
+    <string name="pages_count_format">%d Pages</string>
+    <string name="return_book_button">Return Book</string>
+    <string name="borrow_book_button">Borrow Book</string>
+    <string name="review_corner_title">Review Corner</string>
+    <string name="review_corner_subtitle">Share your thoughts after reading</string>
+    <string name="leave_review">Leave a Review</string>
+    <string name="reviewer_name_label">Reviewer Name</string>
+    <string name="review_placeholder">Example: This book was amazing!</string>
+    <string name="review_label">Your one-sentence review</string>
+    <string name="submit_review_button">Submit Review</string>
+    <string name="community_reviews_title">Community Reviews</string>
+    <string name="no_reviews_yet">No reviews yet. Be the first to review!</string>
+
+    <string name="add_new_book_title">Add New Book</string>
+    <string name="back">Back</string>
+    <string name="add_book_subtitle">Register a new book into the school library system.</string>
+    <string name="book_title_label">Book Title</string>
+    <string name="author_name_label">Author Name</string>
+    <string name="category_label">Category</string>
+    <string name="pages_label">Number of Pages</string>
+    <string name="book_code_label">Book QR/Barcode Content</string>
+    <string name="scan_code_desc">Scan Code</string>
+    <string name="add_to_collection_button">Add to Collection</string>
+    <string name="scan_success_toast">Code captured!</string>
+    <string name="change_language">Change Language</string>
+    <string name="english">English</string>
+    <string name="kannada">Kannada</string>
+</resources>
